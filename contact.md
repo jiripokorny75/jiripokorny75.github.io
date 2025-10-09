@@ -1,6 +1,6 @@
 ---
 title: "Kontakt"
-nav_order: 2
+nav_order: 100
 ---
 
 ## 📫 Kontaktuj mě
