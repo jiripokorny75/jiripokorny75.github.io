@@ -1,7 +1,6 @@
 ---
-layout: page
-title: "CONTACT"
-permalink: /about/contact/
+title: "Kontakt"
+nav_order: 2
 ---
 
 ## 📫 Kontaktuj mě
