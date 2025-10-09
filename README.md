@@ -15,12 +15,6 @@ Jsem začínající vývojář ze Středních Čech, který má celoživotní z�
 - Vue.js
 - SQL
 
-## 📫 Kontaktuj mě
-
-Pokud máš něco na srdci, kontaktuj mně:
-- ✉️ Email: [jiri.pokorny75@gmail.com]
-- 💼 LinkedIn: [linkedin.com/in/jiri.pokorny75]
-
 ---
 
 > „Nejlepší způsob, jak se něco naučit, je to zkusit.“ – Moje motto
