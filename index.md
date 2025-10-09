@@ -3,7 +3,7 @@ title: "Úvod"
 nav_order: 1
 ---
 
-## 👋 Ahoj, vítej na mém GitHubu!
+# 👋 Ahoj, vítej na mém GitHubu!
 
 Jsem začínající vývojář ze Středních Čech, který má celoživotní zájem o nové technologie, kreativitu a otevřený přístup k učení. Tento profil slouží k vyzkoušení funkcí Githubu.
 
