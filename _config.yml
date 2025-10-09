@@ -1,3 +1,6 @@
 theme: jekyll-theme-minimal
 title: Jiří Pokorný
 description: Github prostor pro mé nápady!
+layout: page
+title: "CONTACT"
+permalink: /
