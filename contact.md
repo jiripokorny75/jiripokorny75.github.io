@@ -1,3 +1,6 @@
+layout: page
+title: "CONTACT"
+permalink: /about/contact
 ## 📫 Kontaktuj mě
 
 Pokud máš něco na srdci, kontaktuj mně:
