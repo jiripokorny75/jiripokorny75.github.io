@@ -1,18 +1,25 @@
 :root {
-  /* Základní barvy */
-  --color-primary: #0055a5;           /* Hlavní barva – tlačítka, aktivní prvky */
-  --color-link: #d63384;              /* Barva odkazů – výrazná růžová */
-  --color-text: #212529;              /* Barva běžného textu – tmavší pro kontrast */
-  --color-background: #f0f4f8;        /* Světle modré pozadí stránky */
+  --color-link: #2e8b57; /* zelená barva odkazů */
+  --color-nav-text: #2e8b57; /* zelená barva textu v navigaci */
+  --color-nav-hover: #f0f0f0; /* šedé pozadí při hoveru */
+  --color-nav-active: #ff8c00; /* oranžová pro aktivní položku */
+}
 
-  /* Navigace a postranní menu */
-  --color-sidebar-background: #ffffff; /* Bílé pozadí postranního menu */
-  --color-nav-hover: #ffb703;          /* Žlutá při najetí na položku v menu */
-  --color-nav-active: #0055a5;         /* Aktivní položka v menu – modrá */
-  --color-nav-text: #333333;           /* Barva textu v menu */
+/* Navigační odkazy – barva textu */
+.nav-list .nav-list-item a {
+  color: var(--color-nav-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
 
-  /* Tlačítka a zvýraznění */
-  --color-button-background: #0055a5;
-  --color-button-text: #ffffff;
-  --color-highlight-background: #e0f7fa; /* Pozadí zvýrazněného bloku */
+/* Hover efekt – oranžový text + šedé pozadí s přechodem */
+.nav-list .nav-list-item a:hover {
+  color: #ff8c00; /* oranžová */
+  background-color: #f0f0f0; /* světle šedé pozadí */
+  border-radius: 4px;
+}
+
+/* Aktivní položka v navigaci */
+.nav-list .nav-list-item .active {
+  color: #ff8c00; /* oranžová */
+  font-weight: bold;
 }
