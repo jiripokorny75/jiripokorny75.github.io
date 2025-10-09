@@ -5,5 +5,4 @@ remote_theme: just-the-docs/just-the-docs
 # Navigace
 nav_order:
   - index.md
-  - about.md
   - kontakt.md
