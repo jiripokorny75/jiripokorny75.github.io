@@ -2,6 +2,10 @@ title: Jiří Pokorný
 description: Github prostor pro mé nápady!
 # remote_theme: just-the-docs/just-the-docs
 theme: just-the-docs
+
+sass:
+  style: compressed
+
     
 # Navigace
 nav_order:
