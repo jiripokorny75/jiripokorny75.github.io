@@ -3,44 +3,56 @@ title: "Užitečné odkazy GIT, GITHUB"
 nav_order: 2
 ---
 
-🛠️ Užitečné odkazy GIT a GITHUB
+🛠️ **Užitečné odkazy GIT a GITHUB**
 
 Zde najdeš několik praktických odkazů, které ti pomohou při práci s GITem a GitHubem:
 
-🧠 GitHub dokumentace a výukové materiály
+---
 
-- 📘 Dokumentace GIT: git-scm.com/doc
-- 🐙 GitHub: github.com
-- 🔧 GIT Cheat Sheet (PDF): education.github.com/git-cheat-sheet-education.pdf
-- 📦 GitHub CLI: cli.github.com
-- 📚 Pro Git kniha (zdarma online): git-scm.com/book
-- 📖 GitHub API dokumentace: docs.github.com
-- 🧪 GitHub Skills – interaktivní cvičení: skills.github.com
-- 💬 GitHub Community Forum: github.community
-- 🆘 GitHub Help stránka: help.github.com
+🧠 **GitHub dokumentace a výukové materiály**
 
-💻 GitHub Desktop & VS Code
+- 📘 [Dokumentace GIT](https://git-scm.com/doc)
+- 🐙 [GitHub](https://github.com)
+- 🔧 [GIT Cheat Sheet (PDF)](https://education.github.com/git-cheat-sheet-education.pdf)
+- 📦 [GitHub CLI](https://cli.github.com)
+- 📚 [Pro Git kniha (zdarma online)](https://git-scm.com/book)
+- 📖 [GitHub API dokumentace](https://docs.github.com)
+- 🧪 [GitHub Skills – interaktivní cvičení](https://skills.github.com)
+- 💬 [GitHub Community Forum](https://github.community)
+- 🆘 [GitHub Help stránka](https://help.github.com)
 
-- 🖥️ GitHub Desktop: github.com/desktop/desktop
-- 📘 Dokumentace GitHub Desktop: docs.github.com/en/desktop
-- 🧑‍💻 VS Code repozitář: github.com/microsoft/vscode
-- 📥 Stáhnout VS Code: code.visualstudio.com
+---
 
-📄 Licence a README šablony
+💻 **GitHub Desktop & VS Code**
 
-- 📝 Výběr licence: choosealicense.com
-- 📂 README šablona: gist.github.com/PurpleBooth/109311bb0361f32d87a2#file-readme-template-md
+- 🖥️ [GitHub Desktop](https://github.com/desktop/desktop)
+- 📘 [Dokumentace GitHub Desktop](https://docs.github.com/en/desktop)
+- 🧑‍💻 [VS Code repozitář](https://github.com/microsoft/vscode)
+- 📥 [Stáhnout VS Code](https://code.visualstudio.com)
 
-😄 Emojis a styl
+---
 
-- 🎨 Emoji cheat sheet: webfx.com/tools/emoji-cheat-sheet
+📄 **Licence a README šablony**
 
-📋 Projekty na GitHubu
+- 📝 [Výběr licence](https://choosealicense.com)
+- 📂 [README šablona](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2#file-readme-template-md)
 
-- 📌 O projektech: docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
+---
 
-🐱 Octocat
+😄 **Emojis a styl**
 
-- 🖼️ Galerie: octodex.github.com
-- 🧬 Vytvoř si svého Octocata: myoctocat.com/build-your-octocat
-- 📜 Octocat historie: cameronmcefee.com/work/the-octocat
+- 🎨 [Emoji cheat sheet](https://webfx.com/tools/emoji-cheat-sheet)
+
+---
+
+📋 **Projekty na GitHubu**
+
+- 📌 [O projektech](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+
+---
+
+🐱 **Octocat**
+
+- 🖼️ [Galerie](https://octodex.github.com)
+- 🧬 [Vytvoř si svého Octocata](https://myoctocat.com/build-your-octocat)
+- 📜 [Octocat historie](https://cameronmcefee.com/work/the-octocat)
