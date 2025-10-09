@@ -6,7 +6,7 @@ remote_theme: just-the-docs/just-the-docs
 nav_order:
   - index.md
   - kontakt.md
-  
+
 # Vlastní barvy
 just_the_docs:
   custom_css:
