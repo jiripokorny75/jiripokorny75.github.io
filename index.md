@@ -3,11 +3,8 @@ title: "Úvod"
 nav_order: 1
 ---
 <p align="center">
-  <img src="https://github.com/jiripokorny.png" alt="Jiří Pokorný" style="border-radius:50%; width:120px;">
+  <img src="https://github.com/jiripokorny75.png" alt="Jiří Pokorný" style="border-radius:50%; width:120px;">
 </p>
-
-# Jiří Pokorný
-Github prostor pro mé nápady!
 
 # 👋 Ahoj, vítej na mém GitHubu!
 
