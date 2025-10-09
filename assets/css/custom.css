@@ -1,8 +1,18 @@
 :root {
-  --color-primary: #0055a5;       /* hlavní barva (např. odkazy, tlačítka) */
-  --color-link: #e63946;          /* barva odkazů */
-  --color-text: #333333;          /* barva běžného textu */
-  --color-background: #f8f9fa;    /* barva pozadí */
-  --color-sidebar-background: #ffffff;
-  --color-nav-hover: #ffb703;     /* barva při najetí na menu */
+  /* Základní barvy */
+  --color-primary: #0055a5;           /* Hlavní barva – tlačítka, aktivní prvky */
+  --color-link: #d63384;              /* Barva odkazů – výrazná růžová */
+  --color-text: #212529;              /* Barva běžného textu – tmavší pro kontrast */
+  --color-background: #f0f4f8;        /* Světle modré pozadí stránky */
+
+  /* Navigace a postranní menu */
+  --color-sidebar-background: #ffffff; /* Bílé pozadí postranního menu */
+  --color-nav-hover: #ffb703;          /* Žlutá při najetí na položku v menu */
+  --color-nav-active: #0055a5;         /* Aktivní položka v menu – modrá */
+  --color-nav-text: #333333;           /* Barva textu v menu */
+
+  /* Tlačítka a zvýraznění */
+  --color-button-background: #0055a5;
+  --color-button-text: #ffffff;
+  --color-highlight-background: #e0f7fa; /* Pozadí zvýrazněného bloku */
 }
