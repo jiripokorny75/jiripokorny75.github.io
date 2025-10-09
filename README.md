@@ -1,6 +1,6 @@
 # 👋 Ahoj, vítej na mém GitHubu!
 
-Jsem začínající vývojář ze Středních čech, který miluje technologie, kreativitu a otevřený přístup k učení. Tento profil slouží k vyzkoušení funkcí Githubu.
+Jsem začínající vývojář ze Středních Čech, který má celoživotní zájem o nové technologie, kreativitu a otevřený přístup k učení. Tento profil slouží k vyzkoušení funkcí Githubu.
 
 ## 🛠️ Co tu najdeš
 
