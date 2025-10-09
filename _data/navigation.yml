@@ -1,7 +1,0 @@
-main:
-  - title: "Domů"
-    url: "/"
-  - title: "O mně"
-    url: "/about/"
-  - title: "Kontakt"
-    url: "/about/contact/"
