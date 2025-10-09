@@ -14,33 +14,33 @@ Zde najdeš několik praktických odkazů, které ti pomohou při práci s GITem
 - 🔧 GIT Cheat Sheet(pdf): [education.github.com/git-cheat-sheet-education.pdf](https://education.github.com/git-cheat-sheet-education.pdf)
 - 📦 GitHub CLI: [cli.github.com](https://cli.github.com)
 - 📚 Pro Git kniha (zdarma online): [git-scm.com/book](https://git-scm.com/book)
-- 📖 GitHub API dokumentace: docs.github.com
-- 🧪 GitHub Skills – interaktivní cvičení: skills.github.com
-- 💬 GitHub Community Forum: github.community
-- 🆘 GitHub Help: help.github.com
+- 📖 GitHub API dokumentace: https://docs.github.com
+- 🧪 GitHub Skills – interaktivní cvičení: https://skills.github.com
+- 💬 GitHub Community Forum: https://github.community
+- 🆘 GitHub Help stránka: https://help.github.com
 
 💻 GitHub Desktop & VS Code
 
-- 🖥️ GitHub Desktop: github.com/desktop/desktop
-- 📘 Dokumentace GitHub Desktop: docs.github.com/en/desktop
-- 🧑‍💻 VS Code repozitář: github.com/microsoft/vscode
-- 📥 Stáhnout VS Code: code.visualstudio.com
+- 🖥️ GitHub Desktop: https://github.com/desktop/desktop
+- 📘 Dokumentace GitHub Desktop: https://docs.github.com/en/desktop
+- 🧑‍💻 VS Code repozitář: https://github.com/microsoft/vscode
+- 📥 Stáhnout VS Code: https://code.visualstudio.com
 
 📄 Licence a README šablony
 
-- 📝 Výběr licence: choosealicense.com
-- 📂 README šablona: PurpleBooth gist
+- 📝 Výběr licence: https://choosealicense.com
+- 📂 README šablona: https://gist.github.com/PurpleBooth/109311bb0361f32d87a2#file-readme-template-md
 
 😄 Emojis a styl
 
-- 🎨 Emoji cheat sheet: webfx.com/tools/emoji-cheat-sheet
+- 🎨 Emoji cheat sheet: https://www.webfx.com/tools/emoji-cheat-sheet
 
 📋 Projekty na GitHubu
 
-- 📌 O projektech: docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
+- 📌 O projektech: https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
 
 🐱 Octocat
 
-- 🖼️ Octodex galerie: octodex.github.com
-- 🧬 Vytvoř si svého Octocata: myoctocat.com
-- 📜 Historie Octocata: cameronmcefee.com
+- 🖼️  Galerie: https://octodex.github.com
+- 🧬 Vytvoř si svého Octocata: https://myoctocat.com/build-your-octocat
+- 📜 Octocat historie: http://cameronmcefee.com/work/the-octocat
