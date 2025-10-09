@@ -2,15 +2,11 @@ theme: minimal-mistakes-jekyll
 title: Jiří Pokorný
 description: Github prostor pro mé nápady!
 
-# baseurl: "" # pokud je stránka na GitHub Pages, může být např. "/moje-repozitar"
+# Pokud používáš GitHub Pages, odkomentuj a nastav správně:
+# baseurl: "/moje-repozitar"
 # url: "https://jiripokorny75.github.io"
 
-# Navigace
-nav:
-  - title: "Domů"
-    url: "/"
-  - title: "O mně"
-    url: "/about/"
-  - title: "Kontakt"
-    url: "/about/contact/"
-
+# Aktivace hlavního menu
+header:
+  nav:
+    - name: main
