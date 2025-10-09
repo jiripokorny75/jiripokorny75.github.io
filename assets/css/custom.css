@@ -1,0 +1,8 @@
+:root {
+  --color-primary: #0055a5;       /* hlavní barva (např. odkazy, tlačítka) */
+  --color-link: #e63946;          /* barva odkazů */
+  --color-text: #333333;          /* barva běžného textu */
+  --color-background: #f8f9fa;    /* barva pozadí */
+  --color-sidebar-background: #ffffff;
+  --color-nav-hover: #ffb703;     /* barva při najetí na menu */
+}
