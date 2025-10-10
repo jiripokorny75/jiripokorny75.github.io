@@ -1,3 +1,8 @@
+---
+title: "Laravel"
+nav_order: 3
+---
+
 # Laravel – Začínáme s vývojem
 
 ## 🔧 Framework
