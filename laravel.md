@@ -35,10 +35,10 @@ Skvělý průvodce pro první aplikaci:
 ## 🪟 WINDOWS PowerShell Script
 
 > Spusť jako administrátor. Příkaz nainstaluje PHP, Composer a Laravel installer.
-
+```
 Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://php.new/install/windows/8.4'))
-
-Příkaz nainstaluje PHP, Composer, a Laravel installer 
+```
+> Příkaz nainstaluje PHP, Composer, a Laravel installer 
 
 ---
 
